@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+:root {
+  --ec-soft-white: #F7F7F7;
+  --ec-black: #000000;
+  --ec-purple: #8D73BD;
+  --ec-blue: #417AC4;
+  --ec-green: #359244;
+  --ec-gold: #C9A84C;
+
+  --ec-graph-red: #D03232;
+  --ec-graph-pink: #FB87A8;
+  --ec-graph-purple: #9061DA;
+  --ec-graph-blue: #00B0F0;
+  --ec-graph-mint: #95D6BA;
+  --ec-graph-green: #2C7C2E;
+  --ec-graph-gray: #434444;
+
+  --background: var(--ec-soft-white);
+  --foreground: var(--ec-black);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: 'Arial', 'Helvetica Neue', 'Helvetica', sans-serif;
+}
+
+h1, h2, h3, .ec-headline {
+  font-family: 'Georgia', 'Times New Roman', serif;
+  font-weight: 400;
+}

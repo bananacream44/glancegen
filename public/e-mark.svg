@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 28.0.0, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 viewBox="0 0 320 320" style="enable-background:new 0 0 320 320;" xml:space="preserve">
+<g id="shimmer_logo">
+	<g>
+		<g>
+			<g>
+				<linearGradient id="SVGID_1_" gradientUnits="userSpaceOnUse" x1="80.0156" y1="298.5371" x2="239.9844" y2="21.463">
+					<stop  offset="0.0319" style="stop-color:#F0DA94"/>
+					<stop  offset="0.2159" style="stop-color:#F0DA94"/>
+					<stop  offset="0.5655" style="stop-color:#F0EAC6"/>
+					<stop  offset="0.8747" style="stop-color:#F0DA94"/>
+					<stop  offset="1" style="stop-color:#F0DA94"/>
+				</linearGradient>
+				<path style="fill:url(#SVGID_1_);" d="M160,320C71.775,320,0,248.225,0,160S71.775,0,160,0s160,71.775,160,160
+					S248.225,320,160,320z M160,14C79.495,14,14,79.495,14,160s65.495,146,146,146s146-65.495,146-146S240.505,14,160,14z"/>
+				
+					<linearGradient id="SVGID_00000062158909605057507720000005245020910424148108_" gradientUnits="userSpaceOnUse" x1="80.0156" y1="298.5371" x2="239.9844" y2="21.463">
+					<stop  offset="0.0319" style="stop-color:#F0DA94"/>
+					<stop  offset="0.2159" style="stop-color:#F0DA94"/>
+					<stop  offset="0.5655" style="stop-color:#F0EAC6"/>
+					<stop  offset="0.8747" style="stop-color:#F0DA94"/>
+					<stop  offset="1" style="stop-color:#F0DA94"/>
+				</linearGradient>
+				<path style="fill:url(#SVGID_00000062158909605057507720000005245020910424148108_);" d="M160,1c87.673,0,159,71.327,159,159
+					s-71.327,159-159,159S1,247.673,1,160S72.327,1,160,1 M160,307c81.056,0,147-65.944,147-147S241.056,13,160,13S13,78.944,13,160
+					S78.944,307,160,307 M160,0C71.775,0,0,71.775,0,160s71.775,160,160,160s160-71.775,160-160S248.225,0,160,0L160,0z M160,306
+					c-80.505,0-146-65.495-146-146S79.495,14,160,14s146,65.495,146,146S240.505,306,160,306L160,306z"/>
+			</g>
+			<g>
+				
+					<linearGradient id="SVGID_00000005967633958743388070000013584145888448561290_" gradientUnits="userSpaceOnUse" x1="80.0156" y1="298.5371" x2="239.9844" y2="21.463">
+					<stop  offset="0.0319" style="stop-color:#F0DA94"/>
+					<stop  offset="0.2159" style="stop-color:#F0DA94"/>
+					<stop  offset="0.5655" style="stop-color:#F0EAC6"/>
+					<stop  offset="0.8747" style="stop-color:#F0DA94"/>
+					<stop  offset="1" style="stop-color:#F0DA94"/>
+				</linearGradient>
+				<path style="fill:url(#SVGID_00000005967633958743388070000013584145888448561290_);" d="M195,153v14.001v28h-28H153h-28v-28
+					V153v-28h28H167h28V153z M209,40.999H195V111h-28V69H153V111h-28V40.999H111V111H40.999V125H111v28H69v14.001H111v28H40.999V209
+					H111v70.001H125V209h28v42.001H167V209h28v70.001H209V209h70.001v-13.999H209v-28h42.001V153H209v-28h70.001V111H209V40.999z"/>
+				
+					<linearGradient id="SVGID_00000145780384632793083340000008827028725879797920_" gradientUnits="userSpaceOnUse" x1="80.0156" y1="298.5371" x2="239.9844" y2="21.463">
+					<stop  offset="0.0319" style="stop-color:#F0DA94"/>
+					<stop  offset="0.2159" style="stop-color:#F0DA94"/>
+					<stop  offset="0.5655" style="stop-color:#F0EAC6"/>
+					<stop  offset="0.8747" style="stop-color:#F0DA94"/>
+					<stop  offset="1" style="stop-color:#F0DA94"/>
+				</linearGradient>
+				<path style="fill:url(#SVGID_00000145780384632793083340000008827028725879797920_);" d="M208,41.999V111v1h1h69.001V124H209h-1
+					v1v28v1h1h41.001v12.001H209h-1v1v28v1h1h69.001V208H209h-1v1v69.001H196V209v-1h-1h-28h-1v1v41.001H154V209v-1h-1h-28h-1v1
+					v69.001H112V209v-1h-1H41.999v-11.999H111h1v-1v-28v-1h-1H70V154H111h1v-1v-28v-1h-1H41.999V112H111h1v-1V41.999H124V111v1h1h28
+					h1v-1V70H166V111v1h1h28h1v-1V41.999H208 M124,196.001h1h28H167h28h1v-1v-28V153v-28v-1h-1h-28H153h-28h-1v1v28v14.001v28
+					V196.001 M209,40.999H195V111h-28V69H153V111h-28V40.999H111V111H40.999V125H111v28H69v14.001H111v28H40.999V209H111v70.001H125
+					V209h28v42.001H167V209h28v70.001H209V209h70.001v-13.999H209v-28h42.001V153H209v-28h70.001V111H209V40.999L209,40.999z
+					 M125,195.001v-28V153v-28h28H167h28v28v14.001v28h-28H153H125L125,195.001z"/>
+			</g>
+		</g>
+	</g>
+</g>
+<g id="shadows">
+	<rect x="41" y="195" style="fill:#BA994C;" width="70" height="2"/>
+	<rect x="125" y="195" style="fill:#BA994C;" width="70" height="2"/>
+	<rect x="209" y="195" style="fill:#BA994C;" width="70" height="2"/>
+	<g>
+		<rect x="69" y="153" style="fill:#BA994C;" width="42" height="2"/>
+		<rect x="209" y="153" style="fill:#BA994C;" width="42" height="2"/>
+	</g>
+	<rect x="153" y="69" style="fill:#BA994C;" width="14" height="2"/>
+	<g>
+		<rect x="111" y="41" style="fill:#BA994C;" width="14" height="2"/>
+		<rect x="195" y="41" style="fill:#BA994C;" width="14" height="2"/>
+	</g>
+	<g>
+		<rect x="41" y="111" style="fill:#BA994C;" width="70" height="2"/>
+		<rect x="125" y="111" style="fill:#BA994C;" width="28" height="2"/>
+		<rect x="167" y="111" style="fill:#BA994C;" width="28" height="2"/>
+		<rect x="209" y="111" style="fill:#BA994C;" width="70" height="2"/>
+	</g>
+	<g>
+		<path style="fill:#BA994C;" d="M160,2c87.889,0,159.445,71.233,159.987,158.998c0.002-0.333,0.013-0.664,0.013-0.998
+			C320,71.775,248.225,0,160,0S0,71.775,0,160c0,0.335,0.011,0.668,0.013,1.002C0.553,73.236,72.109,2,160,2z"/>
+	</g>
+	<path style="fill:#BA994C;" d="M160,308.005c80.505,0,146-65.495,146-146c0-0.335-0.01-0.668-0.013-1.002
+		c-0.54,80.047-65.816,145.002-145.987,145.002c-80.17,0-145.445-64.953-145.987-144.998C14.01,161.34,14,161.671,14,162.005
+		C14,242.51,79.495,308.005,160,308.005z"/>
+</g>
+</svg>
